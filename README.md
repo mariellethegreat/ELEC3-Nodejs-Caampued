@@ -30,3 +30,9 @@
 ![N1 package.json](set1/n1-setup/screenshots/n1-finished-package-json.png)
 
 ![N1 npm start](set1/n1-setup/screenshots/n1-npm-start.png)
+
+### N2
+![N2 output](set1/n2-calculator/screenshots/n2-output.png)
+
+### N3
+![N3 output](set1/n3-file-manager/screenshots/n3-output.png)
