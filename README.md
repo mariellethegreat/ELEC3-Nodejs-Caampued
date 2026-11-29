@@ -25,10 +25,8 @@
 ## Screenshots
 
 ### N1
-![N1 output](set1/n1-setup/screenshots/n1-output3.png)
+![N1 version check](set1/n1-setup/screenshots/n1-version-check.png)
 
-### N2
-![N2 output](set1/n2-calculator/screenshots/n2-output.png)
+![N1 package.json](set1/n1-setup/screenshots/n1-finished-package-json.png)
 
-### N3
-![N3 output](set1/n3-file-manager/screenshots/n3-output1.png)
+![N1 npm start](set1/n1-setup/screenshots/n1-npm-start.png)
